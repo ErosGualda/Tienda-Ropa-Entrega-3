@@ -1,0 +1,10 @@
+@use '../abstracts/variables' as v;
+
+.btn-primary {
+  background-color: v.$primary-color;
+  border: none;
+
+  &:hover {
+    background-color: v.$primary-hover;
+  }
+}

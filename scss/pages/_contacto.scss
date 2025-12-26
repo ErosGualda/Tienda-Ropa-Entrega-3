@@ -1,0 +1,10 @@
+@use '../abstracts/variables' as v;
+
+.contacto {
+  max-width: 600px;
+  margin: auto;
+
+  h2 {
+    color: v.$title-color;
+  }
+}

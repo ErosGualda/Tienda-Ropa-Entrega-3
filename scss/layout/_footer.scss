@@ -1,0 +1,16 @@
+@use '../abstracts/variables' as v;
+
+.footer {
+  background-color: v.$footer-bg;
+  color: v.$footer-text;
+
+  a {
+    color: v.$price-color;
+    text-decoration: none;
+    font-weight: 600;
+
+    &:hover {
+      color: v.$primary-hover;
+    }
+  }
+}

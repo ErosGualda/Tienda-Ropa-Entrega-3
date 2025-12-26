@@ -1,0 +1,9 @@
+@use '../abstracts/variables' as v;
+
+.nav-link {
+  color: v.$secondary-color;
+
+  &:hover {
+    color: v.$primary-hover;
+  }
+}

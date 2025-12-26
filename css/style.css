@@ -1,0 +1,106 @@
+@charset "UTF-8";
+/* ABSTRACTS */
+/* COLORES */
+/* FOOTER */
+/* TIPOGRAFÍA */
+/* BASE */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+/* ABSTRACTS */
+body {
+  background-color: #f4efff;
+  color: #383737;
+  font-family: "Poppins", sans-serif;
+}
+
+h1, h2, h3, h5 {
+  color: #6a5acd;
+}
+
+/* LAYOUT */
+/* ABSTRACTS */
+.nav-link {
+  color: #4c4c8a;
+}
+.nav-link:hover {
+  color: #7c63c5;
+}
+
+/* ABSTRACTS */
+.footer {
+  background-color: #d8e8ff;
+  color: #4c4c8a;
+}
+.footer a {
+  color: #492580;
+  text-decoration: none;
+  font-weight: 600;
+}
+.footer a:hover {
+  color: #7c63c5;
+}
+
+/* COMPONENTS */
+/* ABSTRACTS */
+.producto-card {
+  border-radius: 12px;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+.producto-card:hover {
+  transform: scale(1.03);
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.15);
+}
+.producto-card .precio {
+  color: #492580;
+  font-size: 1.2rem;
+  font-weight: bold;
+}
+
+/* ABSTRACTS */
+.btn-primary {
+  background-color: #6a5acd;
+  border: none;
+}
+.btn-primary:hover {
+  background-color: #7c63c5;
+}
+
+/* PAGES */
+header img {
+  margin-top: 2rem;
+}
+
+.productos {
+  margin-top: 2rem;
+}
+
+select {
+  margin-top: 1rem;
+}
+
+/* ABSTRACTS */
+.nosotros {
+  padding: 4rem 0;
+}
+.nosotros h2 {
+  color: #6a5acd;
+}
+.nosotros p {
+  font-size: 1.1rem;
+  line-height: 1.6;
+}
+
+/* ABSTRACTS */
+.contacto {
+  max-width: 600px;
+  margin: auto;
+}
+.contacto h2 {
+  color: #6a5acd;
+}
+
+/*# sourceMappingURL=style.css.map */

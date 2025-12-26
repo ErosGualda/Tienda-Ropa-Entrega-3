@@ -1,0 +1,17 @@
+@use '../abstracts/variables' as v;
+
+.producto-card {
+  border-radius: 12px;
+  transition: transform .3s ease, box-shadow .3s ease;
+
+  &:hover {
+    transform: scale(1.03);
+    box-shadow: 0 4px 15px rgba(0,0,0,.15);
+  }
+
+  .precio {
+    color: v.$price-color;
+    font-size: 1.2rem;
+    font-weight: bold;
+  }
+}
